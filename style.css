@@ -1,0 +1,38 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color:#FFFFFFB3;
+    position:fixed;
+    top:5px
+    width:100vw;
+
+}
+.navbar{
+    height:70px;
+    background:linear-gradient(
+        90deg,
+        #5c32BF 0%,
+        #5c32BF 20%,
+        #E50914 100%
+        );
+    color:#FFFFFF;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    gap:10px;
+}
+
+footer button{
+  background-color: black;
+  color:#FFFFFFB3;
+  height: 25px;
+  width:60px;
+  border-color: aliceblue;
+  font-weight: 600;
+
+}
+
